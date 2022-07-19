@@ -6,8 +6,11 @@ Gifts are a crucial feature in the companions datapack, being one of the most in
 
 
 ## Mechanics
-Every 600 seconds (10 minutes) each online player has a 10% chance to become eligible to receive a gift. The player will be notified with the following chat message: <br>
+Every 600 seconds (10 minutes) each online player has a chance to become eligible to receive a gift. The player will be notified with the following chat message if they become eligible for a gift: <br>
 `"Your companion has a gift for you! Walk over to them to claim it."`
+
+Chance to receive gift can be calculated by `(friendship_level - (friendship_level % 2)) * 0.025 + 0.1`<br>
+Where level 0 has a 10% chance of receiving a gift and level 10 has a 35% chance.
 
 <details>
 <summary>Technical Details</summary>
